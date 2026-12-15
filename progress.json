@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:39:53.641Z",
+  "generated_at": "2026-12-15T15:06:48.709Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -258,6 +258,19 @@
       "path": "problems/1273-tensor-puzzle-upper-triangular-ones-matrix",
       "first_solved_at": "2026-12-14T15:39:54.135Z",
       "last_pushed_at": "2026-12-14T15:39:54.135Z",
+      "language": "python",
+      "lines": 13
+    },
+    "problem:1276": {
+      "kind": "problem",
+      "id": "1276",
+      "title": "Tensor Puzzle: Stack Two Vectors as Rows",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1276",
+      "path": "problems/1276-tensor-puzzle-stack-two-vectors-as-rows",
+      "first_solved_at": "2026-12-15T15:06:48.549Z",
+      "last_pushed_at": "2026-12-15T15:06:48.549Z",
       "language": "python",
       "lines": 13
     }
