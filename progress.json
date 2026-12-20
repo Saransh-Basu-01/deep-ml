@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:11:14.541Z",
+  "generated_at": "2026-12-20T13:58:15.250Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -286,6 +286,19 @@
       "last_pushed_at": "2026-12-15T15:11:14.247Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:1274": {
+      "kind": "problem",
+      "id": "1274",
+      "title": "Tensor Puzzle: Cumulative Sum via Triangular Matmul",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1274",
+      "path": "problems/1274-tensor-puzzle-cumulative-sum-via-triangular-matmul",
+      "first_solved_at": "2026-12-20T13:58:14.981Z",
+      "last_pushed_at": "2026-12-20T13:58:14.981Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
