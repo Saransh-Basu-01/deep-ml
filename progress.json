@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:13:15.602Z",
+  "generated_at": "2026-12-27T16:17:23.302Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -338,6 +338,19 @@
       "last_pushed_at": "2026-12-27T16:13:13.991Z",
       "language": "python",
       "lines": 7
+    },
+    "problem:1279": {
+      "kind": "problem",
+      "id": "1279",
+      "title": "Tensor Puzzle: Compress — Keep True Positions",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1279",
+      "path": "problems/1279-tensor-puzzle-compress-keep-true-positions",
+      "first_solved_at": "2026-12-27T16:17:21.601Z",
+      "last_pushed_at": "2026-12-27T16:17:21.601Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
